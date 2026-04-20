@@ -1,6 +1,8 @@
-def greet(user):
-    """Return a greeting string for a user dict with a 'name' key."""
-    return f"Hello, {user['name']}!"
+def greet(name):
+    """Return a greeting string for the given name."""
+    if name is None:
+        return 'Hello, guest!'
+    return f"Hello, {name}!"
 
 
 def calculate_discount(price, discount_pct):
